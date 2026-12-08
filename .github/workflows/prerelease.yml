@@ -10,6 +10,7 @@ on:
       - .eslintrc.js
       - .flowconfig
       - .yarnrc.yml
+      - .yarn/versions/*
       - package.json
       - prettier.config.js
       - yarn.lock
@@ -18,7 +19,8 @@ on:
       - tsconfig.build.json
       - tsconfig.json
       - README.md
-      - .yarn/versions/*
+      - vitest.config.mts
+      - knip.config.ts
 jobs:
   prerelease:
     name: Publish Prerelease
@@ -26,4 +28,4 @@ jobs:
     secrets: inherit
     with:
       nodeVersionFile: ".nvmrc"
-      npmjsPublishToken: "NPM_PUBLISH_TOKEN_AWS_CLOUDFORMATION_WAIT_READY"
+      npmjsPublishToken: ""

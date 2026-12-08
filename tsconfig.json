@@ -4,5 +4,5 @@
   "compilerOptions": {
     "noEmit": true
   },
-  "include": ["test", "./*.mts", "./*.ts"]
+  "include": ["src", "test", "./*.mts", "./*.ts"]
 }
