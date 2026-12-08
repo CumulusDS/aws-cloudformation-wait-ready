@@ -19,7 +19,7 @@
     "build": "yarn run build:license-checker && yarn compile",
     "compile": "tsc --build tsconfig.build.json --verbose",
     "build:license-checker": "license-checker --csv --out var/licenses.csv",
-    "clean": "shx rm -rf lib",
+    "clean": "shx rm -rf lib var ./node_modules/.cache/tsconfig.build.tsbuildinfo",
     "flow": "echo this is not a flow project",
     "git:commit": "git add package.json .yarn/versions && git commit -m v${npm_package_version}",
     "git:push": "git push --follow-tags",
